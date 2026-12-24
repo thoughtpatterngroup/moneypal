@@ -1,0 +1,3 @@
+
+(()=>{const resize=()=>{const w=document.documentElement.clientWidth;document.documentElement.style.setProperty("--c2-zoom",w<768?Math.min(w/390,1.3):Math.min(w/1440,1));};resize();window.addEventListener("resize",resize,{passive:true});const menu=document.getElementById("c2-mobile-nav");const button=document.querySelector("[data-c2-menu]");if(button&&menu){button.addEventListener("click",()=>{menu.hidden=!menu.hidden;button.setAttribute("aria-expanded",String(!menu.hidden));});menu.addEventListener("click",e=>{if(e.target.closest("a,button")){menu.hidden=true;button.setAttribute("aria-expanded","false");}});window.addEventListener("keydown",e=>{if(e.key==="Escape"){menu.hidden=true;button.setAttribute("aria-expanded","false");}});}})()
+

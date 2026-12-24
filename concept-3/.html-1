@@ -1,0 +1,325 @@
+ata-layer-name="Our leadership story" style="box-sizing:border-box;display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:calc(20 * var(--u))">
+      <div id="c175" data-layer-name="Section tag — THE PEOPLE BEHIND MONEYPAL" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u));width:fit-content">
+        <div id="c174" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+          THE PEOPLE BEHIND MONEYPAL
+        </div>
+      </div>
+      <h2 id="cW8" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(44 * var(--u)));font-weight:500;letter-spacing:-0.025em;line-height:max(34px,calc(52 * var(--u)));white-space:pre-wrap">
+        Experience with<br>a long view.
+      </h2>
+      <p id="cW9" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(20 * var(--u)));line-height:max(18px,calc(30 * var(--u)))">
+        Founder Anup Pai previously founded Fintellix and eSamudaay. Moneypal brings together people committed to building across generations.
+      </p>
+      <a id="cWA" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));font-weight:600;line-height:max(18px,calc(20 * var(--u)))" href="#cWC">
+        Meet our people ↗
+      </a>
+    </div>
+  </section>
+  <section id="cDU" data-layer-name="News and insights" style="align-items:center;background-color:#F7F7F7;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;gap:calc(56 * var(--u));padding:calc(56 * var(--u));width:100%" data-section="News and insights">
+    <div id="cDN" style="background-image:url(assets/community.jpg);background-position:50%;background-size:cover;border-radius:calc(24 * var(--u));box-sizing:border-box;flex-shrink:0;height:calc(320 * var(--u));width:calc(640 * var(--u))" role="img" aria-label="Members of a community outdoors"></div>
+    <div id="cDT" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(24 * var(--u));width:calc(576 * var(--u))">
+      <div id="c177" data-layer-name="Section tag — NEWS &amp; INSIGHTS" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u));width:fit-content">
+        <div id="c176" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+          NEWS &amp; INSIGHTS
+        </div>
+      </div>
+      <h2 id="cDP" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(40 * var(--u)));font-weight:500;line-height:112%">
+        A network in the making.
+      </h2>
+      <p id="cDQ" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(20 * var(--u)));line-height:150%">
+        Follow the planned launches and technology being developed across our group.
+      </p>
+      <a id="cDS" style="background-color:#065E70;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(16 * var(--u));padding-inline:calc(24 * var(--u))" href="#cDU">
+        <div id="cDR" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));font-weight:700;line-height:max(18px,calc(20 * var(--u)))">
+          Explore updates ↗
+        </div>
+      </a>
+    </div>
+  </section>
+  <section id="cXK" data-layer-name="Contact wizard entry" style="align-items:center;background-color:#095AA6;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;gap:calc(64 * var(--u));justify-content:space-between;margin-top:calc(32 * var(--u));overflow:clip;padding:calc(56 * var(--u));position:relative;width:100%" data-section="Contact wizard entry">
+    <svg width="320" height="208" viewBox="0 0 23.291 15.101" xmlns="http://www.w3.org/2000/svg" id="c17H" data-layer-name="Moneypal symbol watermark" style="position:absolute;left:calc(904 * var(--u));top:calc(24 * var(--u));width:calc(320 * var(--u));height:calc(208 * var(--u));opacity:0.06;display:inline-block" aria-hidden="true" focusable="false">
+      <path d="M22.527 0.000 L20.022 0.000 C19.406 0.000 19.044 0.265 18.782 0.589 L10.554 10.613 C10.290 10.936 10.073 11.209 10.073 11.951 L10.073 14.348 C10.073 14.762 10.280 15.101 10.838 15.101 L13.343 15.101 C13.959 15.101 14.321 14.836 14.583 14.512 L22.812 4.488 C23.075 4.166 23.291 3.892 23.291 3.149 L23.291 0.752 C23.291 0.338 23.085 0.000 22.527 0.000 Z M13.218 3.149 L13.218 0.752 C13.218 0.338 13.011 0.000 12.454 0.000 L9.948 0.000 C9.333 0.000 8.971 0.265 8.709 0.589 L0.479 10.613 C0.216 10.936 -0.000 11.209 -0.000 11.951 L-0.000 14.348 C-0.000 14.762 0.207 15.101 0.765 15.101 L3.270 15.101 C3.885 15.101 4.248 14.836 4.509 14.512 L12.738 4.488 C13.002 4.166 13.218 3.892 13.218 3.149 Z" fill="#FFFFFF" />
+    </svg>
+    <div id="cXH" data-layer-name="Let’s connect" style="box-sizing:border-box;display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:calc(16 * var(--u));position:relative">
+      <div id="c179" data-layer-name="Section tag — LET’S CONNECT" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u));width:fit-content">
+        <div id="c178" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+          LET’S CONNECT
+        </div>
+      </div>
+      <h2 id="cY0" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(44 * var(--u)));font-weight:500;letter-spacing:-0.025em;line-height:max(34px,calc(52 * var(--u)))">
+        Start a conversation.
+      </h2>
+      <p id="cY1" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(20 * var(--u)));line-height:max(18px,calc(30 * var(--u)))">
+        Tell us why you’re getting in touch. We’ll ask only for the details needed to respond.
+      </p>
+    </div>
+    <button id="cXJ" data-layer-name="Open contact wizard" style="align-items:center;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;flex-shrink:0;justify-content:center;padding-block:calc(16 * var(--u));padding-inline:calc(32 * var(--u));position:relative" type="button" data-contact="" aria-label="Contact us">
+      <div id="cXI" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));font-weight:700;line-height:max(18px,calc(20 * var(--u)))">
+        Get in touch ↗
+      </div>
+    </button>
+  </section>
+  <footer id="cZ1" data-layer-name="Global footer" style="background-color:#FFFFFF;border-top-color:#CBD2D9;border-top-style:solid;border-top-width:1px;box-sizing:border-box;display:flex;flex-direction:column;gap:calc(32 * var(--u));margin-top:calc(24 * var(--u));padding:calc(56 * var(--u));width:100%" data-section="Global footer">
+    <div id="cZ0" data-layer-name="Footer top" style="box-sizing:border-box;display:flex;gap:calc(48 * var(--u));justify-content:space-between;width:100%">
+      <div id="cYZ" data-layer-name="Footer brand and support" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:calc(368 * var(--u))">
+        <div id="c10G" data-layer-name="Official Moneypal brand mark" style="align-items:center;align-self:start;border-radius:calc(16 * var(--u));box-sizing:border-box;display:flex;justify-content:center">
+          <svg width="188" height="32" viewBox="0 0 115 19.5" xmlns="http://www.w3.org/2000/svg" id="c10H" style="display:inline-block;width:calc(188 * var(--u));height:calc(32 * var(--u));flex-shrink:0" role="img" aria-label="Moneypal logo">
+            <path d="M33.807 11.514 L30.829 0.000 L27.809 0.000 C27.371 0.029 26.998 0.197 26.692 0.503 C26.386 0.810 26.232 1.182 26.232 1.620 L26.232 15.104 L29.122 15.104 L29.122 2.933 L32.230 15.104 L35.426 15.104 L38.491 2.933 L38.491 15.104 L41.380 15.104 L41.380 0.000 L36.783 0.000 L33.807 11.514 Z M50.394 3.546 C49.430 3.196 48.350 3.101 47.153 3.261 C45.957 3.422 44.979 3.940 44.221 4.815 C43.754 5.341 43.411 5.998 43.192 6.786 C42.973 7.574 42.863 8.362 42.863 9.150 C42.863 10.113 42.995 11.040 43.257 11.930 C43.520 12.820 43.958 13.528 44.570 14.053 C45.154 14.579 45.936 14.951 46.913 15.169 C47.891 15.388 48.861 15.366 49.824 15.104 C50.903 14.870 51.794 14.272 52.495 13.309 C52.815 12.842 53.078 12.272 53.283 11.602 C53.487 10.930 53.590 10.128 53.590 9.193 C53.590 7.910 53.341 6.786 52.845 5.823 C52.319 4.743 51.502 3.984 50.394 3.546 Z M50.043 11.776 C49.692 12.302 49.291 12.630 48.839 12.761 C48.387 12.893 47.941 12.878 47.504 12.718 C47.065 12.558 46.760 12.360 46.585 12.126 C46.146 11.602 45.898 10.675 45.840 9.347 C45.781 8.019 46.059 7.019 46.673 6.348 C46.876 6.144 47.197 5.976 47.636 5.844 C48.073 5.713 48.511 5.721 48.948 5.866 C49.387 6.012 49.772 6.348 50.108 6.873 C50.444 7.398 50.612 8.187 50.612 9.238 C50.583 10.404 50.394 11.251 50.043 11.776 Z M63.309 4.203 C62.228 3.532 61.047 3.196 59.764 3.196 C58.508 3.254 57.362 3.619 56.326 4.290 C55.290 4.961 54.772 6.290 54.772 8.274 L54.772 15.104 L57.837 15.104 L57.837 7.661 C57.837 6.961 58.040 6.450 58.449 6.129 C58.858 5.808 59.325 5.647 59.851 5.647 C60.375 5.647 60.850 5.808 61.273 6.129 C61.696 6.450 61.908 6.961 61.908 7.661 L61.908 13.615 C61.908 14.053 62.046 14.411 62.323 14.688 C62.601 14.965 62.959 15.104 63.396 15.104 L64.929 15.104 L64.929 8.274 C64.929 6.231 64.389 4.875 63.309 4.203 Z M71.365 3.196 C69.701 3.196 68.402 3.736 67.469 4.815 C66.563 5.867 66.111 7.326 66.111 9.193 C66.111 11.149 66.578 12.652 67.512 13.702 C68.445 14.782 69.744 15.323 71.408 15.323 C72.780 15.323 73.918 14.987 74.823 14.315 C75.729 13.673 76.341 12.739 76.662 11.514 L74.473 11.514 C74.122 11.514 73.853 11.587 73.663 11.732 C73.473 11.879 73.364 11.996 73.335 12.083 L73.094 12.323 C73.020 12.396 72.940 12.448 72.854 12.477 C72.503 12.682 72.080 12.783 71.584 12.783 C70.824 12.783 70.256 12.550 69.876 12.083 C69.467 11.645 69.248 10.974 69.220 10.069 L76.793 10.069 C76.822 10.011 76.837 9.909 76.837 9.763 L76.837 9.281 C76.837 7.355 76.370 5.852 75.437 4.772 C74.473 3.721 73.115 3.196 71.365 3.196 Z M69.220 8.099 C69.248 7.340 69.467 6.757 69.876 6.348 C70.285 5.939 70.811 5.735 71.452 5.735 C72.152 5.735 72.692 5.939 73.072 6.348 C73.422 6.728 73.626 7.312 73.685 8.099 L69.220 8.099 Z M86.063 3.459 C85.305 3.459 84.838 3.809 84.663 4.509 L82.605 11.688 L80.241 3.459 L76.870 3.459 L80.941 15.060 C81.145 15.673 81.080 16.118 80.744 16.395 C80.408 16.671 79.949 16.811 79.365 16.811 L78.534 16.811 L78.534 19.219 C78.621 19.219 78.730 19.226 78.862 19.240 C78.993 19.255 79.104 19.277 79.190 19.306 L79.804 19.306 C81.000 19.306 81.861 19.131 82.387 18.781 C82.912 18.372 83.350 17.686 83.700 16.723 L88.165 3.459 L86.063 3.459 Z" fill="#000000" />
+            <path d="M96.145 3.612 C95.400 3.335 94.663 3.196 93.934 3.196 C92.533 3.196 91.233 3.568 90.037 4.312 C88.841 5.057 88.242 6.450 88.242 8.493 L88.242 19.394 L89.730 19.394 C90.140 19.394 90.490 19.247 90.782 18.956 C91.073 18.664 91.220 18.314 91.220 17.906 L91.220 13.571 C91.569 14.184 92.036 14.637 92.620 14.928 C93.175 15.190 93.816 15.323 94.547 15.323 C95.918 15.323 97.042 14.768 97.917 13.659 C98.793 12.521 99.230 11.032 99.230 9.193 C99.230 7.413 98.793 5.954 97.917 4.815 C97.479 4.291 96.889 3.889 96.145 3.612 Z M95.553 11.820 C95.115 12.434 94.517 12.739 93.759 12.739 C92.941 12.739 92.313 12.434 91.876 11.820 C91.438 11.266 91.220 10.434 91.220 9.325 C91.220 8.128 91.424 7.252 91.832 6.698 C92.270 6.085 92.883 5.779 93.671 5.779 C94.487 5.779 95.115 6.085 95.553 6.698 C95.991 7.312 96.210 8.187 96.210 9.325 C96.210 10.376 95.991 11.207 95.553 11.820 Z M108.970 4.028 C108.152 3.474 106.927 3.196 105.293 3.196 C103.834 3.196 102.710 3.532 101.922 4.203 C101.222 4.787 100.813 5.531 100.696 6.436 L103.630 6.436 C103.775 6.115 104.009 5.896 104.330 5.779 C104.650 5.662 105.016 5.604 105.425 5.604 C105.804 5.604 106.220 5.669 106.672 5.801 C107.124 5.932 107.351 6.217 107.351 6.654 C107.351 7.238 106.708 7.617 105.425 7.793 C105.161 7.822 104.929 7.858 104.725 7.902 C104.520 7.946 104.345 7.968 104.199 7.968 C103.090 8.143 102.178 8.494 101.463 9.019 C100.748 9.544 100.391 10.419 100.391 11.645 C100.391 12.959 100.784 13.900 101.572 14.469 C102.359 15.038 103.279 15.323 104.330 15.323 C104.855 15.323 105.461 15.286 106.146 15.212 C106.833 15.140 107.481 14.943 108.095 14.622 C108.678 14.331 109.182 13.856 109.605 13.199 C110.028 12.542 110.240 11.630 110.240 10.463 L110.240 6.479 C110.240 5.429 109.817 4.611 108.970 4.028 Z M107.395 10.332 C107.395 11.149 107.161 11.791 106.694 12.258 C106.228 12.725 105.585 12.959 104.768 12.959 C104.271 12.959 103.893 12.842 103.630 12.608 C103.367 12.346 103.236 11.995 103.236 11.558 C103.236 11.237 103.338 10.916 103.542 10.595 C103.775 10.361 104.154 10.172 104.680 10.025 L105.687 9.806 C106.416 9.631 106.985 9.441 107.395 9.238 L107.395 10.332 Z M114.467 0.417 C114.175 0.140 113.825 0.001 113.416 0.001 L111.840 0.001 L111.840 15.104 L114.905 15.104 L114.905 1.446 C114.905 1.037 114.759 0.694 114.467 0.417 Z" fill="#095AA6" />
+            <path d="M22.527 0.000 L20.022 0.000 C19.406 0.000 19.044 0.265 18.782 0.589 L10.554 10.613 C10.290 10.936 10.073 11.209 10.073 11.951 L10.073 14.348 C10.073 14.762 10.280 15.101 10.838 15.101 L13.343 15.101 C13.959 15.101 14.321 14.836 14.583 14.512 L22.812 4.488 C23.075 4.166 23.291 3.892 23.291 3.149 L23.291 0.752 C23.291 0.338 23.085 0.000 22.527 0.000 Z M13.218 3.149 L13.218 0.752 C13.218 0.338 13.011 0.000 12.454 0.000 L9.948 0.000 C9.333 0.000 8.971 0.265 8.709 0.589 L0.479 10.613 C0.216 10.936 -0.000 11.209 -0.000 11.951 L-0.000 14.348 C-0.000 14.762 0.207 15.101 0.765 15.101 L3.270 15.101 C3.885 15.101 4.248 14.836 4.509 14.512 L12.738 4.488 C13.002 4.166 13.218 3.892 13.218 3.149 Z" fill="#095AA6" />
+          </svg>
+        </div>
+        <p id="cYY" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(18 * var(--u)));line-height:max(18px,calc(28 * var(--u)))">
+          Moneypal is supported by Manipal Group.
+        </p>
+      </div>
+      <div id="cZ7" data-layer-name="Our businesses" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:calc(240 * var(--u))">
+        <h3 id="cZ2" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(18 * var(--u)));font-weight:600;line-height:max(18px,calc(24 * var(--u)))">
+          Our businesses
+        </h3>
+        <a id="cZ3" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cCY">
+          Group
+        </a>
+        <a id="cZ4" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cD6">
+          Software
+        </a>
+        <a id="cZ5" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cDE">
+          Marketplaces
+        </a>
+        <a id="cZ6" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cDM">
+          Academy
+        </a>
+      </div>
+      <div id="cZM" data-layer-name="About Moneypal" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:calc(240 * var(--u))">
+        <h3 id="cZH" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(18 * var(--u)));font-weight:600;line-height:max(18px,calc(24 * var(--u)))">
+          About Moneypal
+        </h3>
+        <a id="cZI" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cCN">
+          Our story
+        </a>
+        <a id="cZJ" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cCN">
+          Our purpose
+        </a>
+        <a id="cZK" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cWC">
+          Our people
+        </a>
+        <a id="cZL" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" href="#cDU">
+          News &amp; insights
+        </a>
+      </div>
+      <div id="c10C" data-layer-name="Information" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:calc(240 * var(--u))">
+        <h3 id="c107" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(18 * var(--u)));font-weight:600;line-height:max(18px,calc(24 * var(--u)))">
+          Information
+        </h3>
+        <button id="c108" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" type="button" data-contact="" aria-label="Contact us">
+          Contact us
+        </button>
+        <button id="c109" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" type="button" class="planned-detail" data-planned="FAQs">
+          FAQs
+        </button>
+        <button id="c10A" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" type="button" class="planned-detail" data-planned="Privacy Policy">
+          Privacy Policy
+        </button>
+        <button id="c10B" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))" type="button" class="planned-detail" data-planned="Terms & Conditions">
+          Terms &amp; Conditions
+        </button>
+      </div>
+    </div>
+    <div id="c10F" data-layer-name="Footer legal" style="align-items:center;border-top-color:#CBD2D9;border-top-style:solid;border-top-width:1px;box-sizing:border-box;display:flex;justify-content:space-between;padding-top:calc(24 * var(--u));width:100%">
+      <div id="c10D" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(20 * var(--u)))">
+        Moneypal Digital Services
+      </div>
+      <a id="c10E" style="box-sizing:border-box;color:#095AA6;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));font-weight:500;line-height:max(18px,calc(20 * var(--u)))" href="#cBD">
+        Back to top ↑
+      </a>
+    </div>
+  </footer>
+</main>
+<main id="c17L" data-layer-name="Concept 03 — Ecosystem-led / Mobile 390" style="background-color:#FFFFFF;box-sizing:border-box;display:flex;flex-direction:column;font-size:max(10px,calc(12 * var(--u)));font-synthesis:none;height:fit-content;line-height:max(12px,calc(16 * var(--u)));-moz-osx-font-smoothing:grayscale;overflow:clip;overflow-wrap:anywhere;padding-bottom:calc(8 * var(--u));padding-inline:calc(8 * var(--u));-webkit-font-smoothing:antialiased;width:calc(390 * var(--u))" class="paper-layout mobile-layout" aria-label="Moneypal, Ecosystem-led concept">
+  <header id="c1D5" data-layer-name="Navigation" style="align-items:center;background-color:#FFFFFF;box-sizing:border-box;display:flex;flex-shrink:0;gap:calc(8 * var(--u));height:calc(72 * var(--u));justify-content:space-between;padding-inline:calc(16 * var(--u));width:100%" aria-label="Site header">
+    <div id="c1DG" data-layer-name="Official Moneypal brand mark" style="align-items:center;border-radius:calc(16 * var(--u));box-sizing:border-box;display:flex;flex-shrink:0;justify-content:center;width:calc(132 * var(--u))">
+      <svg width="188" height="32" viewBox="0 0 115 19.5" xmlns="http://www.w3.org/2000/svg" id="c1DH" style="display:inline-block;width:calc(132 * var(--u));height:calc(24 * var(--u));flex-shrink:0" role="img" aria-label="Moneypal logo">
+        <path d="M33.807 11.514 L30.829 0.000 L27.809 0.000 C27.371 0.029 26.998 0.197 26.692 0.503 C26.386 0.810 26.232 1.182 26.232 1.620 L26.232 15.104 L29.122 15.104 L29.122 2.933 L32.230 15.104 L35.426 15.104 L38.491 2.933 L38.491 15.104 L41.380 15.104 L41.380 0.000 L36.783 0.000 L33.807 11.514 Z M50.394 3.546 C49.430 3.196 48.350 3.101 47.153 3.261 C45.957 3.422 44.979 3.940 44.221 4.815 C43.754 5.341 43.411 5.998 43.192 6.786 C42.973 7.574 42.863 8.362 42.863 9.150 C42.863 10.113 42.995 11.040 43.257 11.930 C43.520 12.820 43.958 13.528 44.570 14.053 C45.154 14.579 45.936 14.951 46.913 15.169 C47.891 15.388 48.861 15.366 49.824 15.104 C50.903 14.870 51.794 14.272 52.495 13.309 C52.815 12.842 53.078 12.272 53.283 11.602 C53.487 10.930 53.590 10.128 53.590 9.193 C53.590 7.910 53.341 6.786 52.845 5.823 C52.319 4.743 51.502 3.984 50.394 3.546 Z M50.043 11.776 C49.692 12.302 49.291 12.630 48.839 12.761 C48.387 12.893 47.941 12.878 47.504 12.718 C47.065 12.558 46.760 12.360 46.585 12.126 C46.146 11.602 45.898 10.675 45.840 9.347 C45.781 8.019 46.059 7.019 46.673 6.348 C46.876 6.144 47.197 5.976 47.636 5.844 C48.073 5.713 48.511 5.721 48.948 5.866 C49.387 6.012 49.772 6.348 50.108 6.873 C50.444 7.398 50.612 8.187 50.612 9.238 C50.583 10.404 50.394 11.251 50.043 11.776 Z M63.309 4.203 C62.228 3.532 61.047 3.196 59.764 3.196 C58.508 3.254 57.362 3.619 56.326 4.290 C55.290 4.961 54.772 6.290 54.772 8.274 L54.772 15.104 L57.837 15.104 L57.837 7.661 C57.837 6.961 58.040 6.450 58.449 6.129 C58.858 5.808 59.325 5.647 59.851 5.647 C60.375 5.647 60.850 5.808 61.273 6.129 C61.696 6.450 61.908 6.961 61.908 7.661 L61.908 13.615 C61.908 14.053 62.046 14.411 62.323 14.688 C62.601 14.965 62.959 15.104 63.396 15.104 L64.929 15.104 L64.929 8.274 C64.929 6.231 64.389 4.875 63.309 4.203 Z M71.365 3.196 C69.701 3.196 68.402 3.736 67.469 4.815 C66.563 5.867 66.111 7.326 66.111 9.193 C66.111 11.149 66.578 12.652 67.512 13.702 C68.445 14.782 69.744 15.323 71.408 15.323 C72.780 15.323 73.918 14.987 74.823 14.315 C75.729 13.673 76.341 12.739 76.662 11.514 L74.473 11.514 C74.122 11.514 73.853 11.587 73.663 11.732 C73.473 11.879 73.364 11.996 73.335 12.083 L73.094 12.323 C73.020 12.396 72.940 12.448 72.854 12.477 C72.503 12.682 72.080 12.783 71.584 12.783 C70.824 12.783 70.256 12.550 69.876 12.083 C69.467 11.645 69.248 10.974 69.220 10.069 L76.793 10.069 C76.822 10.011 76.837 9.909 76.837 9.763 L76.837 9.281 C76.837 7.355 76.370 5.852 75.437 4.772 C74.473 3.721 73.115 3.196 71.365 3.196 Z M69.220 8.099 C69.248 7.340 69.467 6.757 69.876 6.348 C70.285 5.939 70.811 5.735 71.452 5.735 C72.152 5.735 72.692 5.939 73.072 6.348 C73.422 6.728 73.626 7.312 73.685 8.099 L69.220 8.099 Z M86.063 3.459 C85.305 3.459 84.838 3.809 84.663 4.509 L82.605 11.688 L80.241 3.459 L76.870 3.459 L80.941 15.060 C81.145 15.673 81.080 16.118 80.744 16.395 C80.408 16.671 79.949 16.811 79.365 16.811 L78.534 16.811 L78.534 19.219 C78.621 19.219 78.730 19.226 78.862 19.240 C78.993 19.255 79.104 19.277 79.190 19.306 L79.804 19.306 C81.000 19.306 81.861 19.131 82.387 18.781 C82.912 18.372 83.350 17.686 83.700 16.723 L88.165 3.459 L86.063 3.459 Z" fill="#000000" />
+        <path d="M96.145 3.612 C95.400 3.335 94.663 3.196 93.934 3.196 C92.533 3.196 91.233 3.568 90.037 4.312 C88.841 5.057 88.242 6.450 88.242 8.493 L88.242 19.394 L89.730 19.394 C90.140 19.394 90.490 19.247 90.782 18.956 C91.073 18.664 91.220 18.314 91.220 17.906 L91.220 13.571 C91.569 14.184 92.036 14.637 92.620 14.928 C93.175 15.190 93.816 15.323 94.547 15.323 C95.918 15.323 97.042 14.768 97.917 13.659 C98.793 12.521 99.230 11.032 99.230 9.193 C99.230 7.413 98.793 5.954 97.917 4.815 C97.479 4.291 96.889 3.889 96.145 3.612 Z M95.553 11.820 C95.115 12.434 94.517 12.739 93.759 12.739 C92.941 12.739 92.313 12.434 91.876 11.820 C91.438 11.266 91.220 10.434 91.220 9.325 C91.220 8.128 91.424 7.252 91.832 6.698 C92.270 6.085 92.883 5.779 93.671 5.779 C94.487 5.779 95.115 6.085 95.553 6.698 C95.991 7.312 96.210 8.187 96.210 9.325 C96.210 10.376 95.991 11.207 95.553 11.820 Z M108.970 4.028 C108.152 3.474 106.927 3.196 105.293 3.196 C103.834 3.196 102.710 3.532 101.922 4.203 C101.222 4.787 100.813 5.531 100.696 6.436 L103.630 6.436 C103.775 6.115 104.009 5.896 104.330 5.779 C104.650 5.662 105.016 5.604 105.425 5.604 C105.804 5.604 106.220 5.669 106.672 5.801 C107.124 5.932 107.351 6.217 107.351 6.654 C107.351 7.238 106.708 7.617 105.425 7.793 C105.161 7.822 104.929 7.858 104.725 7.902 C104.520 7.946 104.345 7.968 104.199 7.968 C103.090 8.143 102.178 8.494 101.463 9.019 C100.748 9.544 100.391 10.419 100.391 11.645 C100.391 12.959 100.784 13.900 101.572 14.469 C102.359 15.038 103.279 15.323 104.330 15.323 C104.855 15.323 105.461 15.286 106.146 15.212 C106.833 15.140 107.481 14.943 108.095 14.622 C108.678 14.331 109.182 13.856 109.605 13.199 C110.028 12.542 110.240 11.630 110.240 10.463 L110.240 6.479 C110.240 5.429 109.817 4.611 108.970 4.028 Z M107.395 10.332 C107.395 11.149 107.161 11.791 106.694 12.258 C106.228 12.725 105.585 12.959 104.768 12.959 C104.271 12.959 103.893 12.842 103.630 12.608 C103.367 12.346 103.236 11.995 103.236 11.558 C103.236 11.237 103.338 10.916 103.542 10.595 C103.775 10.361 104.154 10.172 104.680 10.025 L105.687 9.806 C106.416 9.631 106.985 9.441 107.395 9.238 L107.395 10.332 Z M114.467 0.417 C114.175 0.140 113.825 0.001 113.416 0.001 L111.840 0.001 L111.840 15.104 L114.905 15.104 L114.905 1.446 C114.905 1.037 114.759 0.694 114.467 0.417 Z" fill="#095AA6" />
+        <path d="M22.527 0.000 L20.022 0.000 C19.406 0.000 19.044 0.265 18.782 0.589 L10.554 10.613 C10.290 10.936 10.073 11.209 10.073 11.951 L10.073 14.348 C10.073 14.762 10.280 15.101 10.838 15.101 L13.343 15.101 C13.959 15.101 14.321 14.836 14.583 14.512 L22.812 4.488 C23.075 4.166 23.291 3.892 23.291 3.149 L23.291 0.752 C23.291 0.338 23.085 0.000 22.527 0.000 Z M13.218 3.149 L13.218 0.752 C13.218 0.338 13.011 0.000 12.454 0.000 L9.948 0.000 C9.333 0.000 8.971 0.265 8.709 0.589 L0.479 10.613 C0.216 10.936 -0.000 11.209 -0.000 11.951 L-0.000 14.348 C-0.000 14.762 0.207 15.101 0.765 15.101 L3.270 15.101 C3.885 15.101 4.248 14.836 4.509 14.512 L12.738 4.488 C13.002 4.166 13.218 3.892 13.218 3.149 Z" fill="#095AA6" />
+      </svg>
+    </div>
+    <div id="c1D6" style="align-items:center;box-sizing:border-box;display:flex;flex-shrink:0;gap:calc(8 * var(--u))">
+      <button id="c1D7" style="background-color:#065E70;border-radius:calc(24 * var(--u));box-sizing:border-box;padding:calc(12 * var(--u))" type="button" data-contact="" aria-label="Contact us">
+        <div id="c1D8" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(14 * var(--u)));font-weight:700;line-height:max(14px,calc(18 * var(--u)))">
+          Contact us ↗
+        </div>
+      </button>
+      <button id="c1L8" data-layer-name="Open menu" style="align-items:center;border-color:#065E70;border-radius:calc(24 * var(--u));border-style:solid;border-width:1px;box-sizing:border-box;display:flex;flex-shrink:0;height:calc(44 * var(--u));justify-content:center;width:calc(44 * var(--u))" type="button" data-menu="" aria-label="Open mobile navigation menu">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" id="c1L7" style="display:inline-block;width:calc(24 * var(--u));height:calc(24 * var(--u));flex-shrink:0" aria-hidden="true" focusable="false">
+          <path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="#065E70" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+    </div>
+  </header>
+  <section id="c1CU" data-layer-name="Split hero" style="align-items:start;background-color:#F7F7F7;border-radius:calc(24 * var(--u));box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(24 * var(--u));padding:calc(24 * var(--u));width:100%" data-section="Split hero">
+    <div id="c1CW" data-layer-name="Hero typography" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:100%">
+      <div id="c1D3" data-layer-name="Section tag — A CONNECTED ECOSYSTEM" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u));width:fit-content">
+        <div id="c1D4" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+          A CONNECTED ECOSYSTEM
+        </div>
+      </div>
+      <h1 id="c1D2" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(40 * var(--u)));font-weight:500;letter-spacing:-0.03em;line-height:max(34px,calc(44 * var(--u)));white-space:pre-wrap;width:100%">
+        One network.<br>Many possibilities.
+      </h1>
+      <p id="c1D1" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(24 * var(--u)));width:100%">
+        Connecting software, local commerce and learning around the entrepreneurial household.
+      </p>
+      <div id="c1CX" style="align-items:center;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:calc(8 * var(--u));width:100%">
+        <a id="c1D0" style="background-color:#065E70;border-radius:calc(32 * var(--u));box-sizing:border-box;padding-block:calc(12 * var(--u));padding-inline:calc(16 * var(--u))" href="#c1B0">
+          <div id="c1D0.b" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(15 * var(--u)));font-weight:700;letter-spacing:0.01em;line-height:max(14px,calc(20 * var(--u)))">
+            Explore our group
+          </div>
+        </a>
+        <a id="c1CY" style="border-color:#065E70;border-radius:calc(32 * var(--u));border-style:solid;border-width:1px;box-sizing:border-box;padding-block:calc(12 * var(--u));padding-inline:calc(16 * var(--u))" href="#c1C1">
+          <div id="c1CZ" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(15 * var(--u)));font-weight:600;line-height:max(14px,calc(20 * var(--u)))">
+            Our purpose
+          </div>
+        </a>
+      </div>
+    </div>
+    <div id="c1CV" data-layer-name="Founder portrait" style="background-image:url(assets/harbour.jpg);background-position:50% 60%;background-size:cover;border-radius:calc(16 * var(--u));box-sizing:border-box;flex-shrink:0;height:calc(280 * var(--u));width:100%" role="img" aria-label="Fishing boats along a coastal harbour"></div>
+  </section>
+  <section id="c1CG" data-layer-name="Building for generations" style="align-items:start;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:calc(16 * var(--u));justify-content:space-between;padding-block:calc(32 * var(--u));padding-inline:calc(24 * var(--u));width:100%" data-section="Long-term horizon">
+    <div id="c1CQ" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(12 * var(--u));width:100%">
+      <div id="c1CS" data-layer-name="Section tag — OUR LONG-TERM HORIZON" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u));width:fit-content">
+        <div id="c1CT" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+          OUR LONG-TERM HORIZON
+        </div>
+      </div>
+      <h2 id="c1CR" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(20px,calc(28 * var(--u)));font-weight:500;line-height:max(24px,calc(34 * var(--u)));white-space:pre-wrap;width:100%">
+        Building for generations,<br>not quarters.
+      </h2>
+    </div>
+    <div id="c1CN" style="align-items:center;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(4 * var(--u));width:calc(96 * var(--u))">
+      <div id="c1CP" style="box-sizing:border-box;color:#095AA6;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(40 * var(--u)));font-weight:500;letter-spacing:-0.04em;line-height:max(34px,calc(44 * var(--u)))">
+        25
+      </div>
+      <div id="c1CO" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(15 * var(--u)));line-height:max(14px,calc(20 * var(--u)))">
+        Years
+      </div>
+    </div>
+    <div id="c1CK" style="align-items:center;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(4 * var(--u));width:calc(96 * var(--u))">
+      <div id="c1CM" style="box-sizing:border-box;color:#095AA6;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(40 * var(--u)));font-weight:500;letter-spacing:-0.04em;line-height:max(34px,calc(44 * var(--u)))">
+        100
+      </div>
+      <div id="c1CL" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(15 * var(--u)));line-height:max(14px,calc(20 * var(--u)))">
+        Years
+      </div>
+    </div>
+    <div id="c1CH" style="align-items:center;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(4 * var(--u));width:calc(96 * var(--u))">
+      <div id="c1CJ" style="box-sizing:border-box;color:#095AA6;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(28px,calc(40 * var(--u)));font-weight:500;letter-spacing:-0.04em;line-height:max(34px,calc(44 * var(--u)))">
+        500
+      </div>
+      <div id="c1CI" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(15 * var(--u)));line-height:max(14px,calc(20 * var(--u)))">
+        Years
+      </div>
+    </div>
+  </section>
+  <section id="c1C1" data-layer-name="Our purpose" style="align-items:start;background-color:#F7F7F7;border-radius:calc(24 * var(--u));box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(24 * var(--u));padding:calc(24 * var(--u));width:100%" data-section="Our purpose">
+    <div id="c1CA" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:100%">
+      <div id="c1CC" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:100%">
+        <div id="c1CE" style="background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u))">
+          <div id="c1CF" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+            OUR PURPOSE
+          </div>
+        </div>
+        <h2 id="c1CD" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(20px,calc(32 * var(--u)));font-weight:500;letter-spacing:-0.025em;line-height:max(24px,calc(38 * var(--u)));white-space:pre-wrap;width:100%">
+          Infrastructure for<br>the everyday economy.
+        </h2>
+      </div>
+      <p id="c1CB" style="box-sizing:border-box;color:#48515A;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(24 * var(--u)));width:100%">
+        Moneypal Digital Services is building digital infrastructure for the People’s Economy. Our businesses bring technology, local markets and learning together.
+      </p>
+    </div>
+    <div id="c1C2" data-layer-name="Entrepreneurial households" style="box-sizing:border-box;display:flex;flex-direction:column;gap:calc(12 * var(--u));width:100%">
+      <div id="c1C6" data-layer-name="Our Purpose photo — cropped brand treatment" style="border-radius:calc(16 * var(--u));box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;height:calc(256 * var(--u));overflow:clip;position:relative;width:100%">
+        <div id="c1C9" style="background-image:url(assets/weaver.jpg);background-position:65%;background-size:cover;border-radius:calc(16 * var(--u));box-sizing:border-box;flex-shrink:0;height:calc(256 * var(--u));width:100%" role="img" aria-label="An entrepreneurial household, represented by a weaver at his loom"></div>
+        <svg width="400" height="260" viewBox="0 0 23.291 15.101" xmlns="http://www.w3.org/2000/svg" id="c1C7" data-layer-name="Our purpose — symbol watermark" style="position:absolute;left:calc(16 * var(--u));top:calc(193 * var(--u));width:calc(72 * var(--u));height:calc(47 * var(--u));display:inline-block" aria-hidden="true" focusable="false">
+          <path d="M22.527 0.000 L20.022 0.000 C19.406 0.000 19.044 0.265 18.782 0.589 L10.554 10.613 C10.290 10.936 10.073 11.209 10.073 11.951 L10.073 14.348 C10.073 14.762 10.280 15.101 10.838 15.101 L13.343 15.101 C13.959 15.101 14.321 14.836 14.583 14.512 L22.812 4.488 C23.075 4.166 23.291 3.892 23.291 3.149 L23.291 0.752 C23.291 0.338 23.085 0.000 22.527 0.000 Z M13.218 3.149 L13.218 0.752 C13.218 0.338 13.011 0.000 12.454 0.000 L9.948 0.000 C9.333 0.000 8.971 0.265 8.709 0.589 L0.479 10.613 C0.216 10.936 -0.000 11.209 -0.000 11.951 L-0.000 14.348 C-0.000 14.762 0.207 15.101 0.765 15.101 L3.270 15.101 C3.885 15.101 4.248 14.836 4.509 14.512 L12.738 4.488 C13.002 4.166 13.218 3.892 13.218 3.149 Z" fill="#FFFFFF" />
+        </svg>
+      </div>
+      <div id="c1C3" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(8 * var(--u));width:100%">
+        <p id="c1C5" style="box-sizing:border-box;color:#48515A;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(15 * var(--u)));line-height:max(14px,calc(22 * var(--u)));width:100%">
+          Digital infrastructure for entrepreneurial households.
+        </p>
+        <a id="c1C4" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));font-weight:600;line-height:max(18px,calc(20 * var(--u)))" href="#c1C1">
+          Our approach ↗
+        </a>
+      </div>
+    </div>
+  </section>
+  <section id="c1B0" data-layer-name="Our businesses" style="align-items:start;border-radius:calc(24 * var(--u));box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(24 * var(--u));padding:calc(24 * var(--u));width:100%" data-section="Our businesses">
+    <div id="c1BV" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:100%">
+      <div id="c1BX" style="align-items:start;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(16 * var(--u));width:100%">
+        <div id="c1BZ" data-layer-name="Section tag — THE MONEYPAL GROUP" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(8 * var(--u));padding-inline:calc(16 * var(--u));width:fit-content">
+          <div id="c1C0" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.08em;line-height:max(14px,calc(16 * var(--u)))">
+            THE MONEYPAL GROUP
+          </div>
+        </div>
+        <h2 id="c1BY" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(20px,calc(32 * var(--u)));font-weight:500;letter-spacing:-0.025em;line-height:max(24px,calc(38 * var(--u)));white-space:pre-wrap;width:100%">
+          Three businesses.<br>One shared direction.
+        </h2>
+      </div>
+      <p id="c1BW" style="box-sizing:border-box;color:#48515A;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(24 * var(--u)));width:100%">
+        Separate areas of expertise, connected through a shared vision.
+      </p>
+    </div>
+    <article id="c1BL" data-layer-name="Software" style="align-items:start;border-top-color:#CBD2D9;border-top-style:solid;border-top-width:1px;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(12 * var(--u));padding-block:calc(24 * var(--u));width:100%" data-section="Software">
+      <div id="c1BU" style="box-sizing:border-box;color:#095AA6;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(14 * var(--u)));line-height:max(14px,calc(18 * var(--u)));width:fit-content">
+        01
+      </div>
+      <div id="c1BT" data-layer-name="QR payment technology" style="background-image:url(assets/payment.jpg);background-position:50%;background-size:cover;border-radius:calc(12 * var(--u));box-sizing:border-box;flex-shrink:0;height:calc(176 * var(--u));width:100%" role="img" aria-label="Phone scanning a payment terminal QR code"></div>
+      <div id="c1BP" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(8 * var(--u));width:100%">
+        <h3 id="c1BS" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(20px,calc(28 * var(--u)));font-weight:500;line-height:max(24px,calc(34 * var(--u)));width:100%">
+          Software
+        </h3>
+        <div id="c1BQ" data-layer-name="Status tag" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(4 * var(--u));padding-inline:calc(8 * var(--u));width:fit-content">
+          <div id="c1BR" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.04em;line-height:max(14px,calc(16 * var(--u)))">
+            IN BUILD
+          </div>
+        </div>
+      </div>
+      <p id="c1BO" style="box-sizing:border-box;color:#48515A;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(24 * var(--u)));width:100%">
+        Coherence Banking: privacy-first technology for financial institutions.
+      </p>
+      <a id="c1BM" style="align-items:center;background-color:#065E70;border-color:#065E70;border-radius:calc(32 * var(--u));border-style:solid;border-width:1px;box-sizing:border-box;display:flex;flex-shrink:0;height:calc(44 * var(--u));justify-content:center;width:calc(44 * var(--u))" href="#c1BL" aria-label="Explore Software">
+        <div id="c1BN" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(22 * var(--u)));font-weight:600;line-height:max(18px,calc(28 * var(--u)))">
+          ↗
+        </div>
+      </a>
+    </article>
+    <article id="c1BB" data-layer-name="Marketplaces" style="align-items:start;border-top-color:#CBD2D9;border-top-style:solid;border-top-width:1px;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(12 * var(--u));padding-block:calc(24 * var(--u));width:100%" data-section="Marketplaces">
+      <div id="c1BK" style="box-sizing:border-box;color:#095AA6;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(14 * var(--u)));line-height:max(14px,calc(18 * var(--u)));width:fit-content">
+        02
+      </div>
+      <div id="c1BJ" data-layer-name="Entrepreneurial livelihood" style="background-image:url(assets/beekeeper.jpg);background-position:50%;background-size:cover;border-radius:calc(12 * var(--u));box-sizing:border-box;flex-shrink:0;height:calc(176 * var(--u));width:100%" role="img" aria-label="Beekeeper inspecting a honeycomb"></div>
+      <div id="c1BF" style="box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(8 * var(--u));width:100%">
+        <h3 id="c1BI" style="box-sizing:border-box;color:#171A1D;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(20px,calc(28 * var(--u)));font-weight:500;line-height:max(24px,calc(34 * var(--u)));width:100%">
+          Marketplaces
+        </h3>
+        <div id="c1BG" data-layer-name="Status tag" style="align-items:center;align-self:start;background-color:#E0EFF2;border-radius:calc(32 * var(--u));box-sizing:border-box;display:flex;padding-block:calc(4 * var(--u));padding-inline:calc(8 * var(--u));width:fit-content">
+          <div id="c1BH" style="box-sizing:border-box;color:#065E70;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(13 * var(--u)));font-weight:600;letter-spacing:0.04em;line-height:max(14px,calc(16 * var(--u)))">
+            small: launching Jan 2027
+          </div>
+        </div>
+      </div>
+      <p id="c1BE" style="box-sizing:border-box;color:#48515A;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(16 * var(--u)));line-height:max(18px,calc(24 * var(--u)));width:100%">
+        Local commerce through community-run marketplaces, starting with small.
+      </p>
+      <a id="c1BC" style="align-items:center;background-color:#065E70;border-color:#065E70;border-radius:calc(32 * var(--u));border-style:solid;border-width:1px;box-sizing:border-box;display:flex;flex-shrink:0;height:calc(44 * var(--u));justify-content:center;width:calc(44 * var(--u))" href="#c1BB" aria-label="Explore Marketplaces">
+        <div id="c1BD" style="box-sizing:border-box;color:#FFFFFF;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(15px,calc(22 * var(--u)));font-weight:600;line-height:max(18px,calc(28 * var(--u)))">
+          ↗
+        </div>
+      </a>
+    </article>
+    <article id="c1B1" data-layer-name="Academy" style="align-items:start;border-top-color:#CBD2D9;border-top-style:solid;border-top-width:1px;box-sizing:border-box;display:flex;flex-direction:column;flex-shrink:0;gap:calc(12 * var(--u));padding-block:calc(24 * var(--u));width:100%" data-section="Academy">
+      <div id="c1BA" style="box-sizing:border-box;color:#095AA6;flex-shrink:0;font-family:&quot;Exo 2&quot;, system-ui;font-size:max(12px,calc(14 * var(--u)));line-height:max(14px,calc(18 * var(--u)));width:fit-content">
+        03
+      </div>
+      <div id="c1B9" data-layer-name="Learning through work" style="background-image:url(assets/learning.jpg);background-position:50%
